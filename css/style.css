@@ -1,0 +1,146 @@
+@charset "utf-8";
+
+/* 초기 설정 */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    color: #000;
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+img{
+    vertical-align: top;
+}
+
+#wrap{
+    width: 100%;
+    height: 100vh;
+    background-image: url("https://blog.kakaocdn.net/dna/RxX0w/btqDKVAordS/AAAAAAAAAAAAAAAAAAAAACEBNJJqbIp-9YJUhuldRYu3n2BsMbzEV9_8XvcWlMl_/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1761922799&allow_ip=&allow_referer=&signature=De5f1tavfr%2FwXB0R%2BTvFhlz3Svo%3D");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+}
+
+.header, .slider, .contants, .footer{
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+/* header corner */
+.header{
+    width: 100%;
+    height: 75px;
+    background-color: rgb(33, 44, 66);
+}
+.header_cont{
+    margin: 0 auto;
+    width: 1300px;
+    height: 100%;
+    background-color: rgb(20, 20, 50, 0.9);
+
+    display: flex;
+    align-items: center;
+    border-radius: 10px 10px 0 0;
+}
+
+.header_logo{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    margin-left: 13px;
+    gap: 25px;
+}
+
+.header_logo a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.header_logo a:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+}
+
+.header_logo a img{
+    width: 30px;
+    height: 30px;
+    margin-bottom: 5px;
+}
+
+.header_logo h6{
+    color: rgba(255, 255, 255, 0.5);
+    margin: 0;
+}
+.header_logo h6:hover{
+    color: #fff;
+}
+.title h2{
+    color: #fff;
+    padding: 0 50px;
+}
+
+.title h2:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+}
+
+.order{
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    gap: 20px;
+}
+
+.assembly a,
+.c_language a,
+.python a {
+    display: flex;         /* <h2>와 <span>을 가로로 나란히 배치 */
+    align-items: center;   /* 수직(세로) 가운데 정렬 */
+    
+    /* 🎯 2. 글자와 화살표 사이에 간격(띄어쓰기)을 줍니다. */
+    gap: 20px;
+    
+    color: #fff; /* 텍스트 색상 통일 */
+}
+
+/* 🎯 3. <h2>와 <span>의 기본 마진(여백)을 제거하여 정렬을 깔끔하게 합니다. */
+.assembly a h2,
+.c_language a h2,
+.python a h2,
+.assembly a .arrow,
+.c_language a .arrow {
+    margin: 0; 
+    font-size: 18px; /* 폰트 크기 조절 */
+    font-weight: 900;
+}
+
+.order a h2:hover{
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+}
+
+/* slider corner*/
+.slider{
+    width: 1300px;
+    height: 500px;
+    margin: 0 auto;
+    background-color: rgb(30, 40, 50, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 10px 10px;
+}
+.slider a,
+.slider a img{
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
